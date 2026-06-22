@@ -12,3 +12,28 @@ export interface LegacyTreeExport {
   photos: Photo[]
   legacyPlans: LegacyPlan[]
 }
+
+export interface ImportSummary {
+  totalMembers: number
+  newMembers: number
+  duplicateMembers: number
+  totalStories: number
+  newStories: number
+  duplicateStories: number
+  totalPhotos: number
+  newPhotos: number
+  duplicatePhotos: number
+  totalPlans: number
+  newPlans: number
+  duplicatePlans: number
+  exportedAt: string
+  encrypted: boolean
+}
+
+export interface ImportResult {
+  members: FamilyMember[]
+  stories: Story[]
+  photos: Photo[]
+  plans: LegacyPlan[]
+  summary: ImportSummary
+}
